@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" role="img" aria-label="Centre de formation en ville">
+<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9e2"/><stop offset="1" stop-color="#f4f1ea"/></linearGradient></defs>
+<rect width="400" height="190" fill="url(#c)"/>
+<circle cx="330" cy="46" r="22" fill="#ffd2b8"/>
+<g fill="#c7d6cc"><rect x="20" y="70" width="50" height="120"/><rect x="300" y="60" width="70" height="130"/><rect x="66" y="95" width="40" height="95"/></g>
+<g fill="#b3c6ba"><rect x="30" y="82" width="10" height="12"/><rect x="50" y="82" width="10" height="12"/><rect x="30" y="104" width="10" height="12"/><rect x="50" y="104" width="10" height="12"/><rect x="312" y="74" width="12" height="14"/><rect x="340" y="74" width="12" height="14"/><rect x="312" y="100" width="12" height="14"/><rect x="340" y="100" width="12" height="14"/></g>
+<rect x="120" y="58" width="170" height="132" rx="4" fill="#1c3a2f"/>
+<path d="M112 62 L205 28 L298 62Z" fill="#13261f"/>
+<rect x="138" y="80" width="40" height="34" rx="3" fill="#ffe7d6"/><rect x="232" y="80" width="40" height="34" rx="3" fill="#ffe7d6"/>
+<rect x="138" y="126" width="40" height="30" rx="3" fill="#ffe7d6"/><rect x="232" y="126" width="40" height="30" rx="3" fill="#ffe7d6"/>
+<rect x="188" y="130" width="34" height="60" rx="3" fill="#e8622c"/><circle cx="215" cy="162" r="2.5" fill="#13261f"/>
+<rect x="183" y="78" width="44" height="40" rx="8" fill="#e8622c"/><path d="M200 86h10v8h8v10h-8v8h-10v-8h-8v-10h8z" fill="#fff"/>
+<g fill="#2f5a47"><circle cx="96" cy="150" r="18"/><rect x="94" y="160" width="4" height="30" fill="#13261f"/><circle cx="318" cy="160" r="15"/><rect x="316" y="168" width="4" height="22" fill="#13261f"/></g>
+<rect x="0" y="186" width="400" height="4" fill="#13261f"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" role="img" aria-label="Campement en montagne au crépuscule">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c3a2f"/><stop offset="1" stop-color="#3f7560"/></linearGradient>
+<radialGradient id="f"><stop offset="0" stop-color="#ffb08a" stop-opacity=".9"/><stop offset="1" stop-color="#e8622c" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="190" fill="url(#s)"/>
+<g fill="#fff" opacity=".8"><circle cx="40" cy="25" r="1.4"/><circle cx="90" cy="45" r="1"/><circle cx="150" cy="20" r="1.2"/><circle cx="250" cy="30" r="1"/><circle cx="300" cy="18" r="1.4"/><circle cx="360" cy="40" r="1"/></g>
+<circle cx="335" cy="38" r="14" fill="#f4f1ea"/><circle cx="341" cy="34" r="12" fill="#1c3a2f"/>
+<path d="M0 120 L70 60 L120 95 L190 40 L250 90 L310 55 L400 115 L400 190 L0 190Z" fill="#2a5141"/>
+<path d="M190 40 L206 58 L196 56 L190 64 L182 54Z M310 55 L324 72 L314 70 L310 76 L302 66Z" fill="#e9efe9" opacity=".8"/>
+<path d="M0 150 L90 120 L170 140 L260 115 L400 145 L400 190 L0 190Z" fill="#1c3a2f"/>
+<rect x="0" y="160" width="400" height="30" fill="#13261f"/>
+<circle cx="230" cy="160" r="46" fill="url(#f)"/>
+<path d="M60 162 L105 105 L150 162Z" fill="#e8622c"/><path d="M105 105 L118 162 L92 162Z" fill="#a8441f"/>
+<path d="M280 162 L315 120 L350 162Z" fill="#d5dfd8"/><path d="M315 120 L325 162 L305 162Z" fill="#9fb3a8"/>
+<g transform="translate(230 162)"><path d="M-16 0 L16 -6 M-16 -6 L16 0" stroke="#5a3b22" stroke-width="4" stroke-linecap="round"/>
+<path d="M0 -36 C 10 -22, 12 -12, 0 -4 C -12 -12, -10 -22, 0 -36Z" fill="#ff7a42"/><path d="M0 -24 C 5 -16, 6 -10, 0 -5 C -6 -10, -5 -16, 0 -24Z" fill="#ffd27a"/></g>
+<g fill="#13261f"><path d="M20 162 l10 -40 10 40z M170 162 l8 -30 8 30z M375 162 l9 -36 9 36z"/></g>
+</svg>

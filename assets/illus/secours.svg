@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-label="Un secouriste pose une attelle sur la jambe d'un randonneur blessé, en montagne">
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9e2"/><stop offset="1" stop-color="#f4f1ea"/></linearGradient></defs>
+<rect width="520" height="420" rx="18" fill="url(#b)"/>
+<circle cx="400" cy="90" r="40" fill="#ffd2b8"/>
+<path d="M0 230 L90 150 L150 190 L240 110 L310 170 L380 130 L520 220 L520 420 L0 420Z" fill="#9fbfae"/>
+<path d="M240 110 L262 138 L250 135 L240 148 L228 132Z" fill="#fff"/>
+<path d="M0 280 L120 240 L230 265 L360 235 L520 275 L520 420 L0 420Z" fill="#6f9c86"/>
+<path d="M0 330 C 150 310, 350 315, 520 330 L520 420 L0 420Z" fill="#2f5a47"/>
+<ellipse cx="260" cy="372" rx="190" ry="14" fill="#13261f" opacity=".25"/>
+<!-- sac à dos -->
+<rect x="62" y="292" width="50" height="66" rx="12" fill="#e8622c"/><rect x="70" y="308" width="34" height="22" rx="5" fill="#a8441f"/><path d="M75 292 c0 -14 24 -14 24 0" stroke="#13261f" stroke-width="5" fill="none"/>
+<!-- randonneur assis -->
+<g>
+ <path d="M150 360 L150 300 C150 284 160 276 176 276 L196 276 C212 276 220 286 220 300 L222 360Z" fill="#2f6b8f"/>
+ <rect x="160" y="276" width="56" height="8" rx="4" fill="#245676"/>
+ <circle cx="186" cy="252" r="22" fill="#e9b58f"/>
+ <path d="M164 248 C164 228 208 226 208 246 L208 240 C200 232 176 232 166 240Z" fill="#3d2a1e"/>
+ <path d="M162 244 C166 222 206 222 210 244 C200 236 172 236 162 244Z" fill="#13261f"/>
+ <path d="M152 300 C140 318 140 336 156 344" stroke="#2f6b8f" stroke-width="16" stroke-linecap="round" fill="none"/>
+ <circle cx="158" cy="345" r="8" fill="#e9b58f"/>
+ <!-- jambe tendue avec attelle -->
+ <path d="M206 342 L352 350" stroke="#3a4a42" stroke-width="26" stroke-linecap="round"/>
+ <rect x="250" y="332" width="92" height="7" rx="3" fill="#c8a46a"/><rect x="250" y="355" width="92" height="7" rx="3" fill="#c8a46a"/>
+ <g fill="#e8622c"><rect x="262" y="328" width="12" height="38" rx="3"/><rect x="298" y="328" width="12" height="38" rx="3"/><rect x="330" y="328" width="10" height="38" rx="3"/></g>
+ <path d="M352 336 L376 334 C384 334 386 352 378 356 L352 360Z" fill="#5a3b22"/>
+ <path d="M210 352 L236 370 L250 370" stroke="#3a4a42" stroke-width="24" stroke-linecap="round" fill="none"/>
+ <path d="M244 360 L270 360 C278 360 280 378 272 380 L244 380Z" fill="#5a3b22"/>
+</g>
+<!-- secouriste à genoux -->
+<g>
+ <path d="M330 372 L360 316 L392 316 L400 372Z" fill="#1c3a2f"/>
+ <path d="M370 372 L372 330 L432 330 L438 372Z" fill="#13261f"/>
+ <path d="M352 318 C350 280 360 262 384 260 L404 260 C424 262 432 280 428 318Z" fill="#e8622c"/>
+ <rect x="352" y="290" width="76" height="9" fill="#f4f1ea" opacity=".85"/>
+ <path d="M388 268h8v6h6v8h-6v6h-8v-6h-6v-8h6z" fill="#fff"/>
+ <circle cx="392" cy="236" r="21" fill="#c98b63"/>
+ <path d="M370 234 C370 210 414 210 414 234 L414 228 L370 228Z" fill="#e8622c"/>
+ <rect x="366" y="226" width="52" height="7" rx="3" fill="#a8441f"/>
+ <path d="M362 284 C340 300 324 318 316 334" stroke="#e8622c" stroke-width="15" stroke-linecap="round" fill="none"/>
+ <circle cx="314" cy="338" r="8" fill="#c98b63"/>
+ <path d="M372 290 C356 308 346 322 342 336" stroke="#c85520" stroke-width="13" stroke-linecap="round" fill="none"/>
+ <circle cx="341" cy="340" r="7" fill="#c98b63"/>
+</g>
+<!-- trousse -->
+<rect x="420" y="350" width="64" height="40" rx="8" fill="#f4f1ea" stroke="#13261f" stroke-width="3"/>
+<path d="M446 358h12v8h8v10h-8v8h-12v-8h-8v-10h8z" fill="#e8622c" transform="translate(0 0)"/>
+</svg>

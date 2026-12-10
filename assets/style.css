@@ -116,3 +116,7 @@ details p{margin:0;padding:0 1.3rem 1.2rem;color:var(--gris)}
 .texte{max-width:46rem}.texte h3{margin-top:1.6rem}
 .apparait{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.apparait.vu{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.apparait{opacity:1;transform:none}html{scroll-behavior:auto}}
+.vignette{width:calc(100% + 4rem);max-width:none;margin:-2rem -2rem 1.4rem;height:auto;border-radius:12px 12px 0 0}
+.format{overflow:hidden}
+.illu-grande{width:100%;height:auto;border-radius:18px}
+.chiffres div{padding:1rem 1.2rem}.chiffres b{font-size:2.1rem}
